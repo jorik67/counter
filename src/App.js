@@ -128,7 +128,6 @@ function App() {
         <button style={{ ...baseBtn, backgroundColor: "#d35400", textTransform: "uppercase", letterSpacing: "1px" }} onClick={playRisk}>🎰 РИСК (50/50)</button>
       </div>
 
-      {/* Кнопка сброса */}
       <div>
         <button style={{ backgroundColor: "#111", color: "#f1c40f", border: "3px solid #f1c40f", padding: "12px 40px", borderRadius: "12px", fontSize: "20px", fontWeight: "bold", cursor: "pointer", textTransform: "uppercase" }} onClick={reset}>жирный сброс</button>
       </div>
